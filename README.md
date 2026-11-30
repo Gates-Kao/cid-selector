@@ -4,7 +4,7 @@
 
 ## 内容
 
-- 当前期报告：`index.html`（数据窗口 2026-11-16 ~ 11-22）
+- 当前期报告：`index.html`（数据窗口 2026-11-22 ~ 11-28）
 - 报告包含五大模块：大盘数据 / 选品榜单 / 素材榜单 / 打法分析 / 新客推荐
 
 ## 在线访问（GitHub Pages）
@@ -15,8 +15,9 @@
 
 | 数据窗口 | 在线地址 |
 | --- | --- |
-| 2026-11-16 ~ 11-22（最新） | <https://gates-kao.github.io/cid-selector/> |
-| 2026-11-16 ~ 11-22（归档副本） | <https://gates-kao.github.io/cid-selector/food-cid-weekly-1116-1122.html> |
+| 2026-11-22 ~ 11-28（最新） | <https://gates-kao.github.io/cid-selector/> |
+| 2026-11-22 ~ 11-28（归档副本） | <https://gates-kao.github.io/cid-selector/food-cid-weekly-1122-1128.html> |
+| 2026-11-16 ~ 11-22 | <https://gates-kao.github.io/cid-selector/food-cid-weekly-1116-1122.html> |
 | 2026-11-09 ~ 11-15 | <https://gates-kao.github.io/cid-selector/food-cid-weekly-1109-1115.html> |
 
 ## 更新方式
